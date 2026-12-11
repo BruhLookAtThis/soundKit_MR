@@ -2536,6 +2536,7 @@ NOTE: This is NOT heavily tested! If you run into issues, older script versions 
 ### For SDKT
 - Fixed Option 302 Sub-Option 2 not working at all
 - Adjusted Option 200 to also update Subtitle Mods
+  - Also can now process input folders that only contain subtitle files, on top of only-audio or audio + subtitle inputs
 
 NOTE: This is NOT heavily tested! If you run into issues, older script versions can be found in `\0_DATA\.IGNORE-THIS-FOLDER\`
 
