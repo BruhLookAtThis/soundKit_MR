@@ -2529,6 +2529,18 @@ NOTE: This is NOT heavily tested! If you run into issues, older script versions 
 
 ----------------------------------------------------------------------------------------------------------
 ----------------------------------------------------------------------------------------------------------
+## UPDATE 2.9.9-beta-27 (12-?-2026) (NOT RELEASED YET, `BUG TESTING`)
+
+### For General
+
+### For SDKT
+- Fixed Option 302 Sub-Option 2 not working at all
+- Adjusted Option 200 to also update Subtitle Mods
+
+NOTE: This is NOT heavily tested! If you run into issues, older script versions can be found in `\0_DATA\.IGNORE-THIS-FOLDER\`
+
+----------------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------------
 ## UPDATE X.X.X (MM-DD-YYYY) (NOT RELEASED YET, `BUG TESTING`)
 
 ### For General
