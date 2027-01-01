@@ -2529,7 +2529,7 @@ NOTE: This is NOT heavily tested! If you run into issues, older script versions 
 
 ----------------------------------------------------------------------------------------------------------
 ----------------------------------------------------------------------------------------------------------
-## UPDATE 2.9.9-beta-27 (12-?-2026) (NOT RELEASED YET, `BUG TESTING`)
+## UPDATE 2.9.9-beta-27 (1-?-2027) (NOT RELEASED YET, `BUG TESTING`)
 
 ### For General
 
@@ -2539,6 +2539,9 @@ NOTE: This is NOT heavily tested! If you run into issues, older script versions 
   - Also can now process input folders that only contain subtitle files, on top of only-audio or audio + subtitle inputs
 - Fixed script startup/Options auto-deleting the TEMP folder(s)
   - This would cause errors when, for example, running Option 0 in one instance of the script and Option 302 in another instance at the same
+- Replaced Option 205 with `x` mode in Option 0
+  - Choosing `x` mode in Option 0 now performs the `Trim`, `v` mode, and `z` mode functions
+  - That said, Option 205 is now completely gone as standalone function
 
 NOTE: This is NOT heavily tested! If you run into issues, older script versions can be found in `\0_DATA\.IGNORE-THIS-FOLDER\`
 
